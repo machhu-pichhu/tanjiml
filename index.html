@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tanjim Azad Chowdhury - Portfolio</title>
+
+    <!-- Fix Instagram in-app browser issues -->
+    <meta
+      property="al:ios:url"
+      content="https://e26d52efc2364f3cb5a0ec1908145382-46a608faf78e4a33bd9b70331.fly.dev/"
+    />
+    <meta
+      property="al:android:url"
+      content="https://e26d52efc2364f3cb5a0ec1908145382-46a608faf78e4a33bd9b70331.fly.dev/"
+    />
+    <meta
+      property="al:web:url"
+      content="https://e26d52efc2364f3cb5a0ec1908145382-46a608faf78e4a33bd9b70331.fly.dev/"
+    />
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Tanjim Azad Chowdhury - Cybersecurity enthusiast, tech entrepreneur, and developer"
+    />
+    <meta property="og:title" content="Tanjim Azad Chowdhury - Portfolio" />
+    <meta
+      property="og:description"
+      content="Cybersecurity enthusiast, tech entrepreneur, and developer"
+    />
+    <meta
+      property="og:url"
+      content="https://e26d52efc2364f3cb5a0ec1908145382-46a608faf78e4a33bd9b70331.fly.dev/"
+    />
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <!-- Instagram in-app browser detection and redirect -->
+    <script>
+      // Detect Instagram in-app browser and force external browser
+      if (
+        navigator.userAgent.includes("Instagram") ||
+        window.location.href.includes("fbclid") ||
+        navigator.userAgent.includes("FBAN") ||
+        navigator.userAgent.includes("FBAV")
+      ) {
+        // Show a message to open in external browser
+        document.getElementById("root").innerHTML = `
+          <div style="padding: 20px; text-align: center; font-family: Arial, sans-serif;">
+            <h2>Please open in your browser</h2>
+            <p>Tap the three dots (⋯) at the top right and select "Open in Browser" for the best experience.</p>
+            <p>Or copy this link: ${window.location.href}</p>
+            <button onclick="window.open('${window.location.href}', '_blank')"
+                    style="background: #3b82f6; color: white; padding: 10px 20px; border: none; border-radius: 5px; margin-top: 10px;">
+              Open in Browser
+            </button>
+          </div>
+        `;
+      }
+    </script>
+
+    <script type="module" src="/client/App.tsx"></script>
+  </body>
+</html>

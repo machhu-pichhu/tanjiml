@@ -1,0 +1,15 @@
+node_modules
+dist
+**/node_modules/**
+.git
+.gitignore
+*.log
+*.tmp
+coverage
+tests
+fixtures*
+server
+tmp
+.vscode
+.idea
+Dockerfile
